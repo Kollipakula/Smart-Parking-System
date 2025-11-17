@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Environment variables
+.env
+Backend/.env
+Frontend/.env
+
+# Build folders
+Frontend/dist/
+Backend/build/
+coverage/
+
+# Logs
+logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
